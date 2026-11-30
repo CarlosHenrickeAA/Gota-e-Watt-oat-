@@ -1,4 +1,4 @@
-# Gota & Watt
+# Gota-e-Watt-oat- (Gota & Watt)
 
 Aplicativo Flutter para acompanhar ações cotidianas de economia de água e energia.
 
